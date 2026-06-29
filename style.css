@@ -1,0 +1,92 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background: #0d1117;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+.container {
+    background: #11171f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    height: 500px;
+    margin: 20px auto;
+    padding: 20px 0px;
+    border-radius: 32px;
+    box-shadow:
+        0 30px 60px -20px rgba(0, 0, 0, 0.6),
+        inset 0 1px 1px rgba(255, 255, 255, 0.04);
+    border: none;
+}
+.display {
+    font-size: 26px;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    color: #f3f6fa;
+    text-align: right;
+    width: 85%;
+    height: 12%;
+    margin: 20px auto;
+    background: transparent;
+    border: none;
+    padding: 10px 12px;
+    box-shadow: none;
+    border-radius: 8px;
+    text-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.buttons {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 10px auto;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+button {
+    width: 20%;
+    height: 50px;
+    border-radius: 16px;
+    margin: 5px;
+    border: none;
+    background: #1a222d;
+    color: #eef2f7;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow:
+        -4px -4px 8px rgba(255, 255, 255, 0.03),
+        4px 4px 10px rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+button:hover {
+    background: #1f2935;
+    box-shadow:
+        -4px -4px 8px rgba(255, 255, 255, 0.04),
+        4px 4px 10px rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    transform: none;
+}
+button:active {
+    transform: scale(0.93);
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.6);
+}
+.buttonEquals {
+    background: linear-gradient(160deg, #4fa3ff, #1f6fd6);
+    color: #fff;
+    width: 44%;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px -6px rgba(31, 111, 214, 0.8);
+}
+.buttonEquals:hover {
+    background: linear-gradient(160deg, #5fb0ff, #2a7ae0);
+    box-shadow: 0 8px 24px -6px rgba(31, 111, 214, 0.95);
+}
